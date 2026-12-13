@@ -1,0 +1,75 @@
+PANDUAN WEBSITE PORTOFOLIO - ANDREAS ADII (Windows 10 + VS Code)
+
+A. MEMBUKA WEBSITE
+1. Klik kanan file ZIP > Extract All > Extract.
+   (Jangan membuka website langsung dari dalam ZIP.)
+2. Pasang VS Code dari https://code.visualstudio.com jika belum ada.
+3. Buka VS Code > File > Open Folder > pilih folder "portofolio-andreas"
+   (folder yang berisi index.html).
+4. Cara cepat: klik dua kali index.html di File Explorer.
+5. Cara disarankan: di VS Code buka Extensions (Ctrl+Shift+X), cari
+   "Live Server", Install. Lalu klik kanan index.html > Open with Live Server.
+
+B. SUSUNAN FILE
+index.html                  halaman Home
+about.html                  halaman About
+skills.html                 halaman Skills
+projects.html               halaman Projects
+contact.html                halaman Contact
+assets/skill-*.svg          gambar keahlian
+css/style.css               warna dan tampilan
+js/script.js                proyek, GitHub, menu, animasi, formulir
+assets/foto-default.svg     foto sementara (inisial AA)
+assets/CV-Andreas-Adii.pdf  CV
+
+C. MENGGANTI FOTO PROFIL
+Salin fotomu ke folder assets dan beri nama foto-profil.jpg
+Foto berbentuk persegi paling bagus. Simpan, lalu refresh (F5).
+Jika nama file ekstensinya tersembunyi, aktifkan di File Explorer:
+View > File name extensions (agar tidak jadi foto-profil.jpg.jpg).
+
+D. MENGISI GITHUB
+Buka js/script.js, cari baris:
+    const GITHUB_URL = "";
+Isi dengan alamat profil GitHub aslimu, di antara tanda kutip, lalu
+simpan (Ctrl+S). Dua tombol GitHub otomatis ikut berubah.
+Catatan: "orgil03.com" bukan format username GitHub (username tidak boleh
+memakai titik). Cek username asli di halaman profil GitHub-mu.
+
+E. MENAMBAH PROYEK
+Di js/script.js, bagian "projects", salin satu blok:
+    {
+      title: "Nama Proyek",
+      description: "Penjelasan singkat.",
+      tech: "HTML, CSS",
+      link: ""
+    }
+Pisahkan antar blok dengan koma. Isi link jika proyek sudah online.
+
+F. MENGGANTI CV
+Ganti file assets/CV-Andreas-Adii.pdf dengan CV barumu, nama harus sama.
+Jika index.html dibuka dengan klik dua kali, tombol Download CV bisa hanya
+membuka PDF; simpan dengan ikon unduh di sana. Lewat Live Server atau
+setelah online, file langsung terunduh.
+
+G. TOMBOL KONTAK
+- WhatsApp: butuh internet; membuka chat ke 6282321345678.
+- Email: membuka aplikasi email bawaan Windows. Jika tidak terjadi apa-apa,
+  atur di Settings > Apps > Default apps > Email.
+- Formulir: tidak memakai server. Pesan dibuka di WhatsApp atau aplikasi
+  email, lalu pengunjung menekan Kirim sendiri.
+- Ikon media sosial dimuat dari internet. Tanpa internet, teksnya tetap ada.
+
+H. MENGUBAH WARNA / TEKS
+Warna: bagian :root di css/style.css.
+Teks: edit di file .html sesuai halamannya.
+Jika mengganti email/nomor, ubah di SEMUA file .html yang memuatnya DAN di js/script.js.
+
+I. MENGONLINEKAN (GRATIS) - GitHub Pages
+1. Buat repository baru di github.com (Public).
+2. Add file > Upload files > tarik SEMUA isi folder (index.html harus
+   berada di halaman utama repository) > Commit changes.
+3. Settings > Pages > Source: Deploy from a branch > main, / (root) > Save.
+4. Tunggu beberapa menit; alamat website muncul di halaman Pages.
+Perhatian: setelah online, nomor WhatsApp, email, dan CV bisa dilihat
+siapa saja.
